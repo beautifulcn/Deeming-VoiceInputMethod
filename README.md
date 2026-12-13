@@ -8,6 +8,15 @@
 
 <p align="center"><strong>面向 Windows 的本地优先语音输入工具：按住说话，松开输入。</strong></p>
 
+当前版本：[`v2.1.1`](https://github.com/beautifulcn/Deeming-VoiceInputMethod/releases/tag/v2.1.1)
+
+## v2.1.1 更新
+
+- 修复音频后台任务的启动、退出和录音会话隔离，限制长录音资源占用。
+- 修复分包重采样边界；人声检测失败时回退到原始音频识别。
+- 文本投递保留完整输入位置身份，取消等待期间已失效的会话。
+- 优化设置窗口在不同工作区和 DPI 下的布局及主题资源管理。
+
 ## 为什么选择谛明
 
 - **本地识别**：FireRedASR2 和 Streaming Paraformer 均在本机运行；安装模型后，无需联网即可完成语音识别。
@@ -31,13 +40,13 @@
 - Windows 7 或更高版本，x64。
 - 可用的麦克风输入设备。
 - 安装程序需要管理员权限，默认安装到 64 位 `Program Files\Deeming`。
-- 安装包约 6.9 MiB，不包含 ASR、VAD 或标点模型；准备完整模型组合时建议预留约 6 GB 可用磁盘空间。
+- 安装包不包含 ASR、VAD 或标点模型；准备完整模型组合时建议预留约 6 GB 可用磁盘空间。
 - 首次下载模型需要网络连接；模型安装完成后，本地语音识别可以离线使用。
 - 第三方 LLM 文本处理需要用户自行准备服务地址、模型和 API Key，并可能产生第三方费用。
 
 ## 安装与首次使用
 
-1. 下载并校验 `Deeming-Setup-v2.0.0-x64.exe`。
+1. 下载 [Deeming-Setup-v2.1.1-x64.exe](https://github.com/beautifulcn/Deeming-VoiceInputMethod/releases/download/v2.1.1/Deeming-Setup-v2.1.1-x64.exe)，使用同一发布页的 `SHA256SUMS.txt` 校验 SHA-256。
 2. 运行安装程序，阅读安全与隐私说明及软件最终用户许可协议；接受协议后选择安装目录。
 3. 首次启动时选择模型保存目录。模型目录必须位于程序安装目录之外。
 4. 右键托盘图标打开“设置”，在“模型管理”页下载所需模型。
